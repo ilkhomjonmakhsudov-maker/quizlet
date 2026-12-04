@@ -1,116 +1,696 @@
 [
   {
-    "id": "mediasavodxonlik-1",
-    "title": "Mediasavodxonlik va axborot madaniyati",
+    "id": "faktcheking-9",
+    "title": "9-mavzu. Faktcheking",
     "questions": [
       {
-        "text": "\"Media\" soʻzi lotin tilidan olingan boʻlib, qanday maʼnoni anglatadi?",
+        "text": "Faktcheking (Fact-checking) nima?",
         "time": 20,
         "image": "",
         "options": [
-          { "text": "Xabar", "correct": false },
-          { "text": "Vositachi", "correct": true },
-          { "text": "Ommaviy", "correct": false },
-          { "text": "Maʼlumot", "correct": false }
+          {
+            "text": "Ijtimoiy tarmoqlardagi xabarlarni o‘chirish jarayoni",
+            "correct": false
+          },
+          {
+            "text": "Ma’lumot va da’volarning haqiqatga mosligini ishonchli dalillar asosida tekshirish jarayoni",
+            "correct": true
+          },
+          {
+            "text": "Jurnalistlarning maqola yozish uslubi",
+            "correct": false
+          },
+          {
+            "text": "Har qanday ma’lumotga shubha bilan qarash",
+            "correct": false
+          }
         ]
       },
       {
-        "text": "Birinchi bo'lib \"Axborot savodxonligi\" tushunchasi qayerda va nechinchi yilda kiritilgan?",
+        "text": "TIME jurnali maqolalardagi ma’lumotlarni nashrdan oldin maxsus xodimlar yordamida tekshirishni qaysi yildan yo‘lga qo‘ygan?",
         "time": 20,
         "image": "",
         "options": [
-          { "text": "1988-yil Buyuk Britaniyada", "correct": false },
-          { "text": "1977-yil Yaponiyada", "correct": false },
-          { "text": "1977-yil AQSHda", "correct": true },
-          { "text": "1988-yil Fransiyada", "correct": false }
+          {
+            "text": "1903-yil",
+            "correct": false
+          },
+          {
+            "text": "1945-yil",
+            "correct": false
+          },
+          {
+            "text": "1923-yil",
+            "correct": true
+          },
+          {
+            "text": "2003-yil",
+            "correct": false
+          }
         ]
       },
       {
-        "text": "Dunyodagi birinchi bosma gazeta qayerda chiqa boshlagan?",
+        "text": "Ichki faktcheking nima?",
         "time": 20,
         "image": "",
         "options": [
-          { "text": "Germaniyada", "correct": false },
-          { "text": "Angliyada", "correct": false },
-          { "text": "Rimda", "correct": false },
-          { "text": "Xitoyda", "correct": true }
+          {
+            "text": "Jurnalist yoki muharrir maqolani e’lon qilishdan oldin undagi ma’lumotlarni tekshirishi",
+            "correct": true
+          },
+          {
+            "text": "Maxsus tashkilot allaqachon tarqalgan xabarni tekshirishi",
+            "correct": false
+          },
+          {
+            "text": "Davlat idoralari OAVni nazorat qilishi",
+            "correct": false
+          },
+          {
+            "text": "O‘quvchilarning bir-birini tekshirishi",
+            "correct": false
+          }
         ]
       },
       {
-        "text": "Media savodxonlik Finlandiyada qaysi yildan boshlab oliy o'quv yurtlarining o'quv dasturiga kiritilgan?",
+        "text": "Tashqi faktcheking nima?",
         "time": 20,
         "image": "",
         "options": [
-          { "text": "1965-yilda", "correct": false },
-          { "text": "1970-yilda", "correct": false },
-          { "text": "1977-yilda", "correct": true },
-          { "text": "1990-yilda", "correct": false }
+          {
+            "text": "Muharrirning maqolani nashrdan oldin tekshirishi",
+            "correct": false
+          },
+          {
+            "text": "Muallifning o‘z matnini qayta o‘qishi",
+            "correct": false
+          },
+          {
+            "text": "Xorijiy saytlardagi xabarlarni tarjima qilish",
+            "correct": false
+          },
+          {
+            "text": "Maxsus tashkilot yoki mustaqil tekshiruvchi tarqalgan xabar yoki da’voni dalillar asosida tahlil qilishi",
+            "correct": true
+          }
         ]
       },
       {
-        "text": "Media konsepsiyasini ishlab chiqish asoschilari kimlar?",
+        "text": "FactCheck.org qaysi yili va qayerda tashkil etilgan?",
         "time": 20,
         "image": "",
         "options": [
-          { "text": "Garald Innes va Marshal Maklyuhan", "correct": true },
-          { "text": "N.A Mikovlovsky va Gabriel Garsia", "correct": false },
-          { "text": "Marshal Maklyuhan va Gabriel Garsia", "correct": false },
-          { "text": "G G. Vorobyov va A.P.Ershov", "correct": false }
+          {
+            "text": "2007-yil, Dyuk universitetida",
+            "correct": false
+          },
+          {
+            "text": "2003-yil, Pensilvaniya universiteti qoshida",
+            "correct": true
+          },
+          {
+            "text": "1923-yil, TIME jurnalida",
+            "correct": false
+          },
+          {
+            "text": "2015-yil, IFCN doirasida",
+            "correct": false
+          }
         ]
       },
       {
-        "text": "Medialar evolyutsiyasining ikkinchi bosqichi (XVI asr o'rtalari) nima bilan bog'liq?",
+        "text": "2007-yilda tashkil etilgan PolitiFact qanday baholash shkalasini ishlab chiqqan?",
         "time": 20,
         "image": "",
         "options": [
-          { "text": "Yozuvning kashf etilishi", "correct": false },
-          { "text": "Kitob bosishning ixtiro qilinishi", "correct": true },
-          { "text": "Telegraf va telefonning paydo bo'lishi", "correct": false },
-          { "text": "Personal kompyuterlarning paydo bo'lishi", "correct": false }
+          {
+            "text": "Fact-O-Scale",
+            "correct": false
+          },
+          {
+            "text": "Fake Meter",
+            "correct": false
+          },
+          {
+            "text": "Truth-O-Meter",
+            "correct": true
+          },
+          {
+            "text": "Pinocchio Test",
+            "correct": false
+          }
         ]
       },
       {
-        "text": "Medialar evolyutsiyasining uchinchi bosqichi (XIX asr oxiri – XX asr boshlari) nima bilan bog'liq?",
+        "text": "Xalqaro faktchekerlar tarmog‘ining qisqartmasi qanday?",
         "time": 20,
         "image": "",
         "options": [
-          { "text": "Yozuvning kashf etilishi", "correct": false },
-          { "text": "Kitob bosishning ixtiro qilinishi", "correct": false },
-          { "text": "Elektr aloqa vositalari: telegraf, telefon, radio va televideniyening paydo bo'lishi", "correct": true },
-          { "text": "Personal kompyuterlarning paydo bo'lishi", "correct": false }
+          {
+            "text": "IFCN",
+            "correct": true
+          },
+          {
+            "text": "IFJ",
+            "correct": false
+          },
+          {
+            "text": "UNESCO",
+            "correct": false
+          },
+          {
+            "text": "AFP",
+            "correct": false
+          }
         ]
       },
       {
-        "text": "Hind fotojurnalisti Pabak Sarkarning fikriga ko'ra, mediasavodxonlik sari tashlangan ilk qadam nima?",
+        "text": "Quyidagilardan qaysi biri IFCN tamoyillariga KIRMAYDI?",
         "time": 20,
         "image": "",
         "options": [
-          { "text": "To'g'ri savol bera olish", "correct": true },
-          { "text": "Ko'p gazeta o'qish", "correct": false },
-          { "text": "Internetdan foydalana olish", "correct": false },
-          { "text": "Media matn yarata olish", "correct": false }
+          {
+            "text": "Xolislik va adolatlilik",
+            "correct": false
+          },
+          {
+            "text": "Manbalarning shaffofligi",
+            "correct": false
+          },
+          {
+            "text": "Ochiqlik va xatolarni halol tuzatish",
+            "correct": false
+          },
+          {
+            "text": "Faqat hukumat bayonotlarini tekshirish",
+            "correct": true
+          }
         ]
       },
       {
-        "text": "\"Axborot madaniyati – bu insonning axborot mavjudligiga erkin kirishiga imkon beradigan yangi aloqa turi\" ta'rifi kimga tegishli?",
+        "text": "«Universitet 1992-yilda tashkil etilgan» jumlasi nimaga misol?",
         "time": 20,
         "image": "",
         "options": [
-          { "text": "Norbert Viner", "correct": false },
-          { "text": "Mikhailovskiy V.N.", "correct": true },
-          { "text": "Fedorov A.V.", "correct": false },
-          { "text": "Marshall Maklyuhan", "correct": false }
+          {
+            "text": "Fikr",
+            "correct": false
+          },
+          {
+            "text": "Fakt",
+            "correct": true
+          },
+          {
+            "text": "Feyk",
+            "correct": false
+          },
+          {
+            "text": "Manipulyatsiya",
+            "correct": false
+          }
         ]
       },
       {
-        "text": "Medialar evolyutsiyasining to'rtinchi bosqichi (XX asrning 70-yillari) nima bilan bog'liq?",
+        "text": "«Bu eng yaxshi universitet» jumlasi nimaga misol?",
         "time": 20,
         "image": "",
         "options": [
-          { "text": "Radio va televideniyening paydo bo'lishi", "correct": false },
-          { "text": "Kitob bosishning ixtiro qilinishi", "correct": false },
-          { "text": "Mikroprotsessorli texnika va personal kompyuterlarning paydo bo'lishi", "correct": true },
-          { "text": "Ijtimoiy tarmoqlarning paydo bo'lishi", "correct": false }
+          {
+            "text": "Fikr (subyektiv baho)",
+            "correct": true
+          },
+          {
+            "text": "Fakt",
+            "correct": false
+          },
+          {
+            "text": "Dezinformatsiya",
+            "correct": false
+          },
+          {
+            "text": "Malinformatsiya",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "text": "Ataylab tarqatilgan yolg‘on yoki chalg‘ituvchi ma’lumot qanday ataladi?",
+        "time": 20,
+        "image": "",
+        "options": [
+          {
+            "text": "Misinformation",
+            "correct": false
+          },
+          {
+            "text": "Malinformation",
+            "correct": false
+          },
+          {
+            "text": "Disinformation (dezinformatsiya)",
+            "correct": true
+          },
+          {
+            "text": "Fakt",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "text": "Kishi yolg‘on xabarga chin dildan ishonib, uni aldash niyatisiz boshqalarga yubordi. Bu nima?",
+        "time": 20,
+        "image": "",
+        "options": [
+          {
+            "text": "Disinformation",
+            "correct": false
+          },
+          {
+            "text": "Misinformation",
+            "correct": true
+          },
+          {
+            "text": "Malinformation",
+            "correct": false
+          },
+          {
+            "text": "Faktcheking",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "text": "Haqiqiy shaxsiy ma’lumotlarni zarar yetkazish maqsadida oshkor qilish qanday ataladi?",
+        "time": 20,
+        "image": "",
+        "options": [
+          {
+            "text": "Misinformation",
+            "correct": false
+          },
+          {
+            "text": "Disinformation",
+            "correct": false
+          },
+          {
+            "text": "Feyk",
+            "correct": false
+          },
+          {
+            "text": "Malinformation",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "text": "SIFT usulini kim ishlab chiqqan?",
+        "time": 20,
+        "image": "",
+        "options": [
+          {
+            "text": "Mayk Kolfild",
+            "correct": true
+          },
+          {
+            "text": "Edvard Kennedi",
+            "correct": false
+          },
+          {
+            "text": "Marshall Maklyuhan",
+            "correct": false
+          },
+          {
+            "text": "Norbert Viner",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "text": "SIFT usulidagi «S» harfi nimani anglatadi?",
+        "time": 20,
+        "image": "",
+        "options": [
+          {
+            "text": "Search — qidir",
+            "correct": false
+          },
+          {
+            "text": "Source — manba",
+            "correct": false
+          },
+          {
+            "text": "Stop — to‘xta",
+            "correct": true
+          },
+          {
+            "text": "Share — ulash",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "text": "SIFT usulidagi «T» (Trace) bosqichida nima qilinadi?",
+        "time": 20,
+        "image": "",
+        "options": [
+          {
+            "text": "Xabarni do‘stlarga yuboriladi",
+            "correct": false
+          },
+          {
+            "text": "Da’vo, iqtibos, surat yoki videoning asl manbasi va kontekstigacha kuzatiladi",
+            "correct": true
+          },
+          {
+            "text": "Xabar qanday hissiyot uyg‘otishi baholanadi",
+            "correct": false
+          },
+          {
+            "text": "Sarlavha qisqartiriladi",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "text": "Sahifani batafsil o‘qishdan oldin boshqa oynalarda manba haqida ma’lumot izlash usuli qanday ataladi?",
+        "time": 20,
+        "image": "",
+        "options": [
+          {
+            "text": "Skimming",
+            "correct": false
+          },
+          {
+            "text": "Reverse search",
+            "correct": false
+          },
+          {
+            "text": "Deep reading",
+            "correct": false
+          },
+          {
+            "text": "Lateral reading (yonlama o‘qish)",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "text": "Suratning internetdagi oldingi nusxalari va qayerlarda ishlatilganini topishga yordam beradigan vosita qaysi?",
+        "time": 20,
+        "image": "",
+        "options": [
+          {
+            "text": "TinEye",
+            "correct": true
+          },
+          {
+            "text": "Lex.uz",
+            "correct": false
+          },
+          {
+            "text": "PolitiFact",
+            "correct": false
+          },
+          {
+            "text": "Stat.uz",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "text": "Videodan alohida kadrlarni ajratish va video hamda suratlarni tekshirish uchun qaysi vosita ishlatiladi?",
+        "time": 20,
+        "image": "",
+        "options": [
+          {
+            "text": "Google Fact Check Explorer",
+            "correct": false
+          },
+          {
+            "text": "Factchecker.uz",
+            "correct": false
+          },
+          {
+            "text": "InVID-WeVerify",
+            "correct": true
+          },
+          {
+            "text": "Gov.uz",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "text": "Qonunlar, qarorlar va huquqiy hujjatlarni tekshirish uchun qaysi birlamchi manbaga murojaat qilinadi?",
+        "time": 20,
+        "image": "",
+        "options": [
+          {
+            "text": "Stat.uz",
+            "correct": false
+          },
+          {
+            "text": "Lex.uz",
+            "correct": true
+          },
+          {
+            "text": "WHO",
+            "correct": false
+          },
+          {
+            "text": "TinEye",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "text": "Google Fact Check Explorer haqida qaysi fikr to‘g‘ri?",
+        "time": 20,
+        "image": "",
+        "options": [
+          {
+            "text": "Google tekshiruvlarni o‘zi o‘tkazadi",
+            "correct": false
+          },
+          {
+            "text": "Faqat AQSh siyosatini tekshiradi",
+            "correct": false
+          },
+          {
+            "text": "Faqat videolarni tekshiradi",
+            "correct": false
+          },
+          {
+            "text": "Turli tashkilotlar e’lon qilgan tekshiruvlarni topishga yordam beradi",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "text": "Bir nechta saytning aynan bir xil xabarni tarqatgani nimani anglatadi?",
+        "time": 20,
+        "image": "",
+        "options": [
+          {
+            "text": "Rostligini avtomatik isbotlamaydi — ular bitta tekshirilmagan manbaga tayangan bo‘lishi mumkin",
+            "correct": true
+          },
+          {
+            "text": "Xabar albatta rost ekanini",
+            "correct": false
+          },
+          {
+            "text": "Xabar albatta yolg‘on ekanini",
+            "correct": false
+          },
+          {
+            "text": "Xabar rasmiy manbadan olinganini",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "text": "Rasm qidiruv tizimida topilmasa, bu nimani anglatadi?",
+        "time": 20,
+        "image": "",
+        "options": [
+          {
+            "text": "Rasm albatta soxta",
+            "correct": false
+          },
+          {
+            "text": "Rasm sun’iy intellekt yaratgan",
+            "correct": false
+          },
+          {
+            "text": "Faqat hozircha mos nusxa topilmagan; soxtaligini isbotlamaydi",
+            "correct": true
+          },
+          {
+            "text": "Rasm albatta haqiqiy",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "text": "Tekshiruv natijasi e’lon qilinishidan oldin bayonot egasiga javob berish imkonini berish qaysi tamoyil?",
+        "time": 20,
+        "image": "",
+        "options": [
+          {
+            "text": "Fata bayyanu",
+            "correct": false
+          },
+          {
+            "text": "Audi alteram partem — «ikkinchi tomonni ham tingla»",
+            "correct": true
+          },
+          {
+            "text": "Lateral reading",
+            "correct": false
+          },
+          {
+            "text": "Truth-O-Meter",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "text": "«Muallif — sizning tabiiy raqibingiz» degan nasihat kimga tegishli?",
+        "time": 20,
+        "image": "",
+        "options": [
+          {
+            "text": "Edvard Kennedi, TIME jurnali hammuassisi",
+            "correct": true
+          },
+          {
+            "text": "Mayk Kolfild",
+            "correct": false
+          },
+          {
+            "text": "Pabak Sarkar",
+            "correct": false
+          },
+          {
+            "text": "Marshall Maklyuhan",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "text": "Ishonchsiz axborot ishonchli axborotga qaraganda necha baravar tezroq tarqaladi (slayddagi ma’lumotga ko‘ra)?",
+        "time": 20,
+        "image": "",
+        "options": [
+          {
+            "text": "2 baravar",
+            "correct": false
+          },
+          {
+            "text": "3 baravar",
+            "correct": false
+          },
+          {
+            "text": "6 baravar",
+            "correct": true
+          },
+          {
+            "text": "10 baravar",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "text": "«Al Kaponening bepul oshxonasi» deb tarqalgan oq-qora surat haqida Reuters Fact Check qanday xulosaga kelgan?",
+        "time": 20,
+        "image": "",
+        "options": [
+          {
+            "text": "Haqiqiy 1930-yillar surati",
+            "correct": false
+          },
+          {
+            "text": "Boshqa voqeaga tegishli eski surat",
+            "correct": false
+          },
+          {
+            "text": "Fotomontaj qilingan haqiqiy surat",
+            "correct": false
+          },
+          {
+            "text": "Sun’iy intellekt yordamida yaratilgan tasvir",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "text": "Quyidagilardan qaysi biri feyk xabarning belgisi EMAS?",
+        "time": 20,
+        "image": "",
+        "options": [
+          {
+            "text": "«Zudlik bilan barchaga yuboring!» degan chaqiriq",
+            "correct": false
+          },
+          {
+            "text": "Rasmiy hujjatga aniq havola berilgani",
+            "correct": true
+          },
+          {
+            "text": "Dalilsiz anonim manbaga tayanish",
+            "correct": false
+          },
+          {
+            "text": "Shov-shuvli sarlavha va hissiy bosim",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "text": "Faktchekingda «Fikr» bilan qanday ishlanadi?",
+        "time": 20,
+        "image": "",
+        "options": [
+          {
+            "text": "Fikrning o‘zi tekshirilmaydi, ammo unga asos bo‘lgan dalillar tekshiriladi",
+            "correct": true
+          },
+          {
+            "text": "Fikr fakt kabi to‘liq tekshiriladi",
+            "correct": false
+          },
+          {
+            "text": "Fikr doim yolg‘on deb baholanadi",
+            "correct": false
+          },
+          {
+            "text": "Fikr umuman e’tiborga olinmaydi",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "text": "Maktabgacha yoshdagi bolalarga faktchekingni qanday o‘rgatish tavsiya etiladi?",
+        "time": 20,
+        "image": "",
+        "options": [
+          {
+            "text": "«Faktcheking» atamasini yodlatish orqali",
+            "correct": false
+          },
+          {
+            "text": "Ularga internetdan foydalanishni taqiqlash orqali",
+            "correct": false
+          },
+          {
+            "text": "«Buni kim aytdi?», «Buni qayerdan bilding?» kabi oddiy savollar orqali",
+            "correct": true
+          },
+          {
+            "text": "IFCN tamoyillarini o‘qitish orqali",
+            "correct": false
+          }
         ]
       }
     ]
